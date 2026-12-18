@@ -63,6 +63,8 @@ The CLI prints the output path, current resource count, SHA256 and coverage.
 Counts depend on the selected inputs and current profile.
 Import the resulting ZIP in WMDroid's resource-pack settings.
 
+Both ROM profiles supply 32×32 participant icons at `calendar/participants/check.png`, `cross.png`, and `question.png`.
+
 The Korean ROM also supplies `calendar/lunar/korean.json`: 150 lunar year
 words for 1900–2049 and Korean day, month and leap-month captions. The file
 contains data only. Applications load this optional data for lunar calendar display.

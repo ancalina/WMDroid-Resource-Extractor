@@ -42,6 +42,8 @@ python3 extract_pack.py --vista-iso /path/vista_x64.iso \
 
 CLI는 출력 경로, 현재 리소스 수, SHA256과 추출 범위를 표시합니다. 리소스 수는 선택한 입력과 현재 프로필에 따라 달라집니다. 생성한 ZIP은 WMDroid의 리소스팩 설정에서 가져오세요.
 
+두 ROM 프로필은 참석자 아이콘 `calendar/participants/check.png`, `cross.png`, `question.png`를 제공합니다. 크기는 32×32 픽셀입니다.
+
 한국어 ROM은 `calendar/lunar/korean.json`도 제공합니다. 이 파일에는 1900–2049년의 음력 연도 데이터 워드 150개와 한국어 일, 월, 윤월 표기가 들어 있습니다. 파일에는 데이터만 포함됩니다. 앱은 음력 달력을 표시할 때 이 선택적 데이터를 불러옵니다. USA 및 Vista 팩에는 이 파일이 없습니다.
 
 ## 언어와 적용 방법

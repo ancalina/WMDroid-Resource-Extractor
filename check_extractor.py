@@ -202,6 +202,20 @@ with tempfile.TemporaryDirectory() as directory:
     rejected(lambda: sdk_msi_pack(source, {'sha256':'0'*64}, root))
     assert not (root/'sdkfiles.cab').exists()
     profile = json.loads((Path(__file__).parent / 'profile.json').read_text())
+    participant_paths = {f'assets/calendar/participants/{role}.png': b'own icon '+role.encode()
+                         for role in ('check', 'cross', 'question')}
+    for recipe in (profile['rom'], profile['sdk_msi']['rom']):
+        participant_rows = [row for row in recipe['rasters']
+                            if row['asset'].startswith('calendar/participants/')]
+        assert {row['asset'] for row in participant_rows} == {key[7:] for key in participant_paths}
+        assert all(row['module']=='outres.192.dll' and row['size']==[32,32] for row in participant_rows)
+    assert canonical_resources(participant_paths, profile) == participant_paths
+    assert physical_paths(participant_paths, profile) == {key:key[7:] for key in participant_paths}
+    write_pack(participant_paths, root/'participants.zip', profile)
+    with zipfile.ZipFile(root/'participants.zip') as archive:
+        assert set(archive.namelist()) == {'pack.json'} | {key[7:] for key in participant_paths}
+        for key,data in participant_paths.items():
+            assert archive.read(key[7:]) == data
     assert profile['rom']['lunar_calendar']['asset'] == 'calendar/lunar/korean.json'
     assert 'lunar_calendar' not in profile['sdk_msi']['rom']
     # All four templates must be extractable from either supported ROM recipe.

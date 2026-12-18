@@ -113054,6 +113054,39 @@
         "rgba_sha256": "7a500a16ce151610a8b3a934a8c9fa43d968edbb59ff554c9124982863f89856"
       },
       {
+        "asset": "drawables/wm_cpl_screen.png",
+        "module": "shellres.192.dll",
+        "id": 13906,
+        "language": 1033,
+        "size": [
+          64,
+          64
+        ],
+        "rgba_sha256": "cafc4a6a3cded3e604dfa0b3a339881ba2d99a007ab83c1a24bbafb45b93851e"
+      },
+      {
+        "asset": "drawables/wm_cpl_input.png",
+        "module": "shellres.192.dll",
+        "id": 13936,
+        "language": 1033,
+        "size": [
+          64,
+          64
+        ],
+        "rgba_sha256": "dab7950bb0507e5156b3f2de27e8bf9a768ee139f27962fe0070020cc3dbbd80"
+      },
+      {
+        "asset": "drawables/wm_cpl_remove_programs.png",
+        "module": "shellres.192.dll",
+        "id": 13943,
+        "language": 1033,
+        "size": [
+          64,
+          64
+        ],
+        "rgba_sha256": "02114d89a94ec7887a2e9dc82ec19db70b602976e8292ee893afe442ad347b1d"
+      },
+      {
         "asset": "drawables/wm_cpl_sounds.png",
         "module": "shellres.192.dll",
         "id": 13924,
@@ -113360,6 +113393,116 @@
           64
         ],
         "rgba_sha256": "684d34a0d0b58bf809bfdcd3daf5c7c89024f777dceadc4e68c0ad9b1e17245f"
+      },
+      {
+        "asset": "calendar/participants/check.png",
+        "module": "outres.192.dll",
+        "id": 31851,
+        "language": 1033,
+        "size": [
+          32,
+          32
+        ],
+        "rgba_sha256": "220fced301dc2832c4f79fb0bcaca4ba25c05db2997ddaaebc8e792650615e5a"
+      },
+      {
+        "asset": "calendar/participants/cross.png",
+        "module": "outres.192.dll",
+        "id": 31853,
+        "language": 1033,
+        "size": [
+          32,
+          32
+        ],
+        "rgba_sha256": "9545323a62556c4a2116d4f2ce2fbacd8e7ba35ac64f35ec1bd4a23f324b0bb8"
+      },
+      {
+        "asset": "calendar/participants/question.png",
+        "module": "outres.192.dll",
+        "id": 31852,
+        "language": 1033,
+        "size": [
+          32,
+          32
+        ],
+        "rgba_sha256": "f167d0c0e40b72fc5c419e7b1ef8fb365d6a9c55e6c72ddf0b2e7df35b8654f5"
+      },
+      {
+        "asset": "tasks/priority-high.png",
+        "module": "outres.192.dll",
+        "id": 10003,
+        "language": 1033,
+        "size": [
+          32,
+          32
+        ],
+        "rgba_sha256": "25b1cf3e437f2e0715b50f1a40ba33f9a5ac588edb23196d96eec01de055696d"
+      },
+      {
+        "asset": "tasks/priority-low.png",
+        "module": "outres.192.dll",
+        "id": 10004,
+        "language": 1033,
+        "size": [
+          32,
+          32
+        ],
+        "rgba_sha256": "4be312d524223f4390e5f7d39c8bc3e20ca0e191459dc687f3b6158ecd4f2d04"
+      },
+      {
+        "asset": "messaging/sms.png",
+        "module": "outres.192.dll",
+        "id": 10010,
+        "language": 1033,
+        "size": [
+          32,
+          32
+        ],
+        "rgba_sha256": "5572574e40c6b2365a79fda9a65db92156070a1419b547f1a6e25bdd3875a11c"
+      },
+      {
+        "asset": "messaging/outlook.png",
+        "module": "outres.192.dll",
+        "id": 10011,
+        "language": 1033,
+        "size": [
+          32,
+          32
+        ],
+        "rgba_sha256": "4943546bbf8876971d40a706f799a1fa6a99f2d59562ec3387191865bc0b206e"
+      },
+      {
+        "asset": "messaging/mms.png",
+        "module": "outres.192.dll",
+        "id": 10012,
+        "language": 1033,
+        "size": [
+          32,
+          32
+        ],
+        "rgba_sha256": "b41324785972fab58b506bb720b14cba16119e2656172808ccb8dcca3b904021"
+      },
+      {
+        "asset": "messaging/new-account.png",
+        "module": "outres.192.dll",
+        "id": 10013,
+        "language": 1033,
+        "size": [
+          32,
+          32
+        ],
+        "rgba_sha256": "cd9f70a6cf1e847ca8d080e73eb8485602d47599e00dcac558dbd5077e303846"
+      },
+      {
+        "asset": "drawables/wm_cpl_updates.png",
+        "module": "autoupdatecpl.cpl",
+        "id": 101,
+        "language": 1033,
+        "size": [
+          64,
+          64
+        ],
+        "rgba_sha256": "a52fbf9e94b76f406ce311623ece5335a2329b18faa40cecf163cb4fb0e2d3c8"
       }
     ],
     "byte_resources": [
@@ -114168,6 +114311,198 @@
           64
         ],
         "rgba_sha256": "dac18797dc090823b8b3d0ad316788bb86044d105c9688bdb294a499799229bf"
+      },
+      {
+        "asset": "rom-status/wait_4896.png",
+        "module": "shellres.192.dll",
+        "type": 2,
+        "id": 4896,
+        "language": 1033,
+        "size": [
+          64,
+          64
+        ],
+        "rgba_sha256": "3b09dbeb4d898af03456aa63adf3188ca90349eb00035f16cba131663485ed74"
+      },
+      {
+        "asset": "rom-status/wait_4897.png",
+        "module": "shellres.192.dll",
+        "type": 2,
+        "id": 4897,
+        "language": 1033,
+        "size": [
+          64,
+          64
+        ],
+        "rgba_sha256": "08af6785214786d94fdf28e17fc2d433511661ce2e8f32b0c8905c69998e4fa5"
+      },
+      {
+        "asset": "rom-status/wait_4898.png",
+        "module": "shellres.192.dll",
+        "type": 2,
+        "id": 4898,
+        "language": 1033,
+        "size": [
+          64,
+          64
+        ],
+        "rgba_sha256": "e0d54e87e007b6afc99f039ccc40c7bc8330edb043fc1dd43514cef5d34d36fe"
+      },
+      {
+        "asset": "rom-status/wait_4899.png",
+        "module": "shellres.192.dll",
+        "type": 2,
+        "id": 4899,
+        "language": 1033,
+        "size": [
+          64,
+          64
+        ],
+        "rgba_sha256": "123e6ad2f74d3028f55b0dfd1a054b7e413009091bc6595169fb3f12fd120f91"
+      },
+      {
+        "asset": "rom-status/wait_4900.png",
+        "module": "shellres.192.dll",
+        "type": 2,
+        "id": 4900,
+        "language": 1033,
+        "size": [
+          64,
+          64
+        ],
+        "rgba_sha256": "ee07f6a7f296dd81370fce495decacd4405ef519e6d900ad67f389ad076ef5c0"
+      },
+      {
+        "asset": "rom-status/wait_4901.png",
+        "module": "shellres.192.dll",
+        "type": 2,
+        "id": 4901,
+        "language": 1033,
+        "size": [
+          64,
+          64
+        ],
+        "rgba_sha256": "ebd1b0380f62ee1fd0cd086fbd8cfcefa7573337e57d234837ab90287adb783b"
+      },
+      {
+        "asset": "rom-status/wait_4902.png",
+        "module": "shellres.192.dll",
+        "type": 2,
+        "id": 4902,
+        "language": 1033,
+        "size": [
+          64,
+          64
+        ],
+        "rgba_sha256": "a761fd7cc0e290fbb849131e4939104f30bf3d7f24cbe4193ec4a8f32b7a2817"
+      },
+      {
+        "asset": "rom-status/wait_4903.png",
+        "module": "shellres.192.dll",
+        "type": 2,
+        "id": 4903,
+        "language": 1033,
+        "size": [
+          64,
+          64
+        ],
+        "rgba_sha256": "72bdddc0b08b6c2b6356178ba9d326b2de97459119a96964478750a2bf0265dd"
+      },
+      {
+        "asset": "rom-status/wait_4904.png",
+        "module": "shellres.192.dll",
+        "type": 2,
+        "id": 4904,
+        "language": 1033,
+        "size": [
+          64,
+          64
+        ],
+        "rgba_sha256": "3b09dbeb4d898af03456aa63adf3188ca90349eb00035f16cba131663485ed74"
+      },
+      {
+        "asset": "rom-status/wait_4905.png",
+        "module": "shellres.192.dll",
+        "type": 2,
+        "id": 4905,
+        "language": 1033,
+        "size": [
+          64,
+          64
+        ],
+        "rgba_sha256": "7b39db2b74c8320e664f77f923d2a460b6dbf915c0d9fd125dae9736cff073d3"
+      },
+      {
+        "asset": "rom-status/wait_4906.png",
+        "module": "shellres.192.dll",
+        "type": 2,
+        "id": 4906,
+        "language": 1033,
+        "size": [
+          64,
+          64
+        ],
+        "rgba_sha256": "682cef2da484d5e4df0bd6dace55d9d577ae0c40efbce243a17de20527c518b6"
+      },
+      {
+        "asset": "rom-status/wait_4907.png",
+        "module": "shellres.192.dll",
+        "type": 2,
+        "id": 4907,
+        "language": 1033,
+        "size": [
+          64,
+          64
+        ],
+        "rgba_sha256": "90a97b4f690dd620dbe537162649150eb37cd36eb8904a8299848b0a7c831cec"
+      },
+      {
+        "asset": "rom-status/wait_4908.png",
+        "module": "shellres.192.dll",
+        "type": 2,
+        "id": 4908,
+        "language": 1033,
+        "size": [
+          64,
+          64
+        ],
+        "rgba_sha256": "ee07f6a7f296dd81370fce495decacd4405ef519e6d900ad67f389ad076ef5c0"
+      },
+      {
+        "asset": "rom-status/wait_4909.png",
+        "module": "shellres.192.dll",
+        "type": 2,
+        "id": 4909,
+        "language": 1033,
+        "size": [
+          64,
+          64
+        ],
+        "rgba_sha256": "81b1e9322fc12e901490dc2fc5029075d9ba990c9345c14bfe0d7136b9b24d9a"
+      },
+      {
+        "asset": "rom-status/wait_4910.png",
+        "module": "shellres.192.dll",
+        "type": 2,
+        "id": 4910,
+        "language": 1033,
+        "size": [
+          64,
+          64
+        ],
+        "rgba_sha256": "bf19f740c5c497595ec708a8409d832be692471d1383e8a4ae0c6018c04b2668"
+      },
+      {
+        "asset": "rom-status/wait_4911.png",
+        "module": "shellres.192.dll",
+        "type": 2,
+        "id": 4911,
+        "language": 1033,
+        "size": [
+          64,
+          64
+        ],
+        "rgba_sha256": "7dc7c84188901db013ec746e95757c470c4ba17e048c8bd5743758a1faa91d7c"
       }
     ],
     "gradient_table": {
@@ -114579,6 +114914,39 @@
           "rgba_sha256": "7a500a16ce151610a8b3a934a8c9fa43d968edbb59ff554c9124982863f89856"
         },
         {
+          "asset": "drawables/wm_cpl_screen.png",
+          "module": "shellres.192.dll",
+          "id": 13906,
+          "language": 1033,
+          "size": [
+            64,
+            64
+          ],
+          "rgba_sha256": "cafc4a6a3cded3e604dfa0b3a339881ba2d99a007ab83c1a24bbafb45b93851e"
+        },
+        {
+          "asset": "drawables/wm_cpl_input.png",
+          "module": "shellres.192.dll",
+          "id": 13936,
+          "language": 1033,
+          "size": [
+            64,
+            64
+          ],
+          "rgba_sha256": "dab7950bb0507e5156b3f2de27e8bf9a768ee139f27962fe0070020cc3dbbd80"
+        },
+        {
+          "asset": "drawables/wm_cpl_remove_programs.png",
+          "module": "shellres.192.dll",
+          "id": 13943,
+          "language": 1033,
+          "size": [
+            64,
+            64
+          ],
+          "rgba_sha256": "02114d89a94ec7887a2e9dc82ec19db70b602976e8292ee893afe442ad347b1d"
+        },
+        {
           "asset": "drawables/wm_cpl_sounds.png",
           "module": "shellres.192.dll",
           "id": 13924,
@@ -114885,6 +115253,116 @@
             64
           ],
           "rgba_sha256": "684d34a0d0b58bf809bfdcd3daf5c7c89024f777dceadc4e68c0ad9b1e17245f"
+        },
+        {
+          "asset": "calendar/participants/check.png",
+          "module": "outres.192.dll",
+          "id": 31851,
+          "language": 1033,
+          "size": [
+            32,
+            32
+          ],
+          "rgba_sha256": "220fced301dc2832c4f79fb0bcaca4ba25c05db2997ddaaebc8e792650615e5a"
+        },
+        {
+          "asset": "calendar/participants/cross.png",
+          "module": "outres.192.dll",
+          "id": 31853,
+          "language": 1033,
+          "size": [
+            32,
+            32
+          ],
+          "rgba_sha256": "9545323a62556c4a2116d4f2ce2fbacd8e7ba35ac64f35ec1bd4a23f324b0bb8"
+        },
+        {
+          "asset": "calendar/participants/question.png",
+          "module": "outres.192.dll",
+          "id": 31852,
+          "language": 1033,
+          "size": [
+            32,
+            32
+          ],
+          "rgba_sha256": "f167d0c0e40b72fc5c419e7b1ef8fb365d6a9c55e6c72ddf0b2e7df35b8654f5"
+        },
+        {
+          "asset": "tasks/priority-high.png",
+          "module": "outres.192.dll",
+          "id": 10003,
+          "language": 1033,
+          "size": [
+            32,
+            32
+          ],
+          "rgba_sha256": "25b1cf3e437f2e0715b50f1a40ba33f9a5ac588edb23196d96eec01de055696d"
+        },
+        {
+          "asset": "tasks/priority-low.png",
+          "module": "outres.192.dll",
+          "id": 10004,
+          "language": 1033,
+          "size": [
+            32,
+            32
+          ],
+          "rgba_sha256": "4be312d524223f4390e5f7d39c8bc3e20ca0e191459dc687f3b6158ecd4f2d04"
+        },
+        {
+          "asset": "messaging/sms.png",
+          "module": "outres.192.dll",
+          "id": 10010,
+          "language": 1033,
+          "size": [
+            32,
+            32
+          ],
+          "rgba_sha256": "5572574e40c6b2365a79fda9a65db92156070a1419b547f1a6e25bdd3875a11c"
+        },
+        {
+          "asset": "messaging/outlook.png",
+          "module": "outres.192.dll",
+          "id": 10011,
+          "language": 1033,
+          "size": [
+            32,
+            32
+          ],
+          "rgba_sha256": "4943546bbf8876971d40a706f799a1fa6a99f2d59562ec3387191865bc0b206e"
+        },
+        {
+          "asset": "messaging/mms.png",
+          "module": "outres.192.dll",
+          "id": 10012,
+          "language": 1033,
+          "size": [
+            32,
+            32
+          ],
+          "rgba_sha256": "b41324785972fab58b506bb720b14cba16119e2656172808ccb8dcca3b904021"
+        },
+        {
+          "asset": "messaging/new-account.png",
+          "module": "outres.192.dll",
+          "id": 10013,
+          "language": 1033,
+          "size": [
+            32,
+            32
+          ],
+          "rgba_sha256": "cd9f70a6cf1e847ca8d080e73eb8485602d47599e00dcac558dbd5077e303846"
+        },
+        {
+          "asset": "drawables/wm_cpl_updates.png",
+          "module": "autoupdatecpl.cpl",
+          "id": 101,
+          "language": 1033,
+          "size": [
+            64,
+            64
+          ],
+          "rgba_sha256": "a52fbf9e94b76f406ce311623ece5335a2329b18faa40cecf163cb4fb0e2d3c8"
         }
       ],
       "byte_resources": [

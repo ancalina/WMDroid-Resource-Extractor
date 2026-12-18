@@ -105,6 +105,9 @@ def physical_paths(files, profile):
     for index, frame in enumerate(frames, 1):
         add(f'rom-status/connection_progress_{frame}.png',
             f'status/connection/connecting-{index:02d}.png')
+    # shellres wait cursor: the native busy wheel, frames in resource order.
+    for index, frame in enumerate(range(4896, 4912), 1):
+        add(f'rom-status/wait_{frame}.png', f'status/wait/wait-{index:02d}.png')
 
     def core_assets(value):
         if isinstance(value, dict):
@@ -125,7 +128,7 @@ def physical_paths(files, profile):
                     add(asset, 'files/' + stem[len('doclist_'):].replace('_', '-') + '.png')
                 elif asset.startswith('rom-calendar/') and asset not in fixed:
                     add(asset, 'calendar/' + stem.replace('_', '-') + '.png')
-                elif asset.startswith(('media/', 'pwi/')):
+                elif asset.startswith(('media/', 'pwi/', 'calendar/', 'tasks/', 'messaging/')):
                     add(asset, asset)
             for child in value.values():
                 core_assets(child)
